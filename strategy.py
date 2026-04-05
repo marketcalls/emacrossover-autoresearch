@@ -11,7 +11,7 @@ from openalgo import ta
 # Strategy Parameters
 # ---------------------------------------------------------------------------
 
-FAST_EMA = 10
+FAST_EMA = 12
 ENTRY_SLOW_EMA = 30
 EXIT_SLOW_EMA = 50
 MOMENTUM_LOOKBACK = 9     # EMA momentum lookback
