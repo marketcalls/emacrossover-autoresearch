@@ -14,7 +14,7 @@ from openalgo import ta
 FAST_EMA = 10
 ENTRY_SLOW_EMA = 30
 EXIT_SLOW_EMA = 50
-MOMENTUM_LOOKBACK = 5     # EMA momentum lookback
+MOMENTUM_LOOKBACK = 7     # EMA momentum lookback
 ALLOCATION = 0.80
 
 
