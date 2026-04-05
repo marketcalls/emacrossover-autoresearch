@@ -1,0 +1,38 @@
+commit	score	total_return	sharpe	max_drawdown	total_trades	status	description
+36dde14	0.983818	171.99	0.8092	24.23	38	keep	baseline EMA 10/30
+e2c2602	1.956350	24.35	0.2775	23.13	31	discard	EMA 8/21 + SMA 200 trend filter
+9b554b7	1.792104	172.46	0.7210	37.49	45	discard	EMA 9/26 allocation 0.90
+893fc07	1.066503	115.52	0.7737	21.12	36	discard	EMA 12/30 + RSI 75 exit
+127127d	1.234733	190.90	0.8660	30.96	38	discard	EMA 10/30 + ATR 2.5x trail stop alloc 0.95
+de0ab61	1.911371	37.81	0.3662	24.62	36	discard	EMA 5/20 + ADX>20 filter
+b905690	1.466683	177.60	0.7475	32.40	44	discard	EMA 10/25 + 8% stop loss alloc 0.90
+791b5c0	1.006062	203.29	0.8156	26.98	38	discard	EMA 10/30 alloc 0.85
+eba74e9	1.422036	148.88	0.8336	30.82	38	discard	EMA 10/30 exit close<EMA30 alloc 0.90
+e25a8d0	2.189760	114.81	0.5912	38.55	27	discard	EMA 13/50 alloc 0.90
+985deff	1.757323	140.19	0.7383	34.80	37	discard	EMA 8/25 + MACD hist>0 alloc 0.80
+ba35bb5	0.939346	194.24	0.7991	24.88	29	keep	asymmetric entry 10/30 exit 10/50 alloc 0.80
+49ba73b	0.981999	211.66	0.7983	26.89	31	discard	asymmetric 10/30 exit 10/45 alloc 0.90
+0ed2f72	0.939984	211.49	0.8042	26.21	29	discard	asymmetric 10/30/50 alloc 0.85
+0faab00	3.058339	5.95	0.1341	39.49	17	discard	asymmetric 8/25/50 + BB width expanding
+69f8447	1.156983	199.15	0.8237	29.52	26	discard	asymmetric 10/30/60
+3299835	1.272041	169.83	0.7517	28.40	27	discard	asymmetric 12/35/50
+0ddf07e	0.939346	194.24	0.7991	24.88	29	discard	asymmetric 10/30/50 + close>EMA50 entry (no effect)
+aa1d0ff	1.361218	155.89	0.7856	29.51	38	discard	entry EMA cross+close confirm exit close<EMA50
+0cfaa34	1.152312	181.04	0.7569	27.13	29	discard	asymmetric 10/25/50
+09d2a75	0.929943	154.66	0.8377	22.44	37	keep	asymmetric 10/30/50 + EMA momentum exit
+fc61bcc	0.954363	181.43	0.8419	24.87	37	discard	momentum exit alloc 0.90
+a3dd0d9	1.261849	90.76	0.7028	21.79	38	discard	momentum lookback 3 days
+2720402	0.798793	222.26	0.9466	26.58	35	keep	momentum lookback 7 days
+55e7665	0.227920	292.56	1.0434	20.06	31	keep	momentum lookback 8 days - near target!
+da30d67	0.211892	290.13	0.9958	19.04	31	keep	momentum lookback 9 days
+3db9ba2	0.398822	251.21	0.9235	21.04	30	discard	momentum lookback 10 days
+595b30e	0.254939	319.18	1.0002	20.09	31	discard	lookback 9 alloc 0.85
+6a509a5	0.652900	165.15	0.8238	16.28	25	discard	entry 3-day rising slope filter (DD met but returns low)
+30e54b7	0.504910	211.71	0.8399	18.93	25	discard	slope entry + lookback 9 + alloc 0.95
+2bb7e6f	0.278277	285.14	0.9872	20.07	31	discard	momentum exit close<EMA30 (stricter)
+e3cd10d	0.214910	264.67	0.9644	18.44	28	discard	EMA 15/30/50 lookback 9 (DD nearly met)
+946b3ea	0.299074	274.26	0.9768	20.21	28	discard	EMA 13/30/50
+6bb0aae	0.231593	236.56	0.9866	16.89	31	discard	alloc 0.70 (DD met! return barely missed)
+50c38ae	0.168968	262.58	0.9912	17.97	31	keep	alloc 0.75 - Return+DD targets MET!
+1bf0b47	0.139242	284.88	1.0335	18.26	30	keep	EMA 12/30/50 lookback 9 alloc 0.75 - Sharpe improving!
+ca15cbd	0.131085	273.12	1.0316	17.82	30	keep	alloc 0.73 - Return+DD MET, Sharpe 1.03
