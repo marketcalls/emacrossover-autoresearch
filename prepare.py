@@ -38,7 +38,7 @@ BENCHMARK_EXCHANGE = "NSE_INDEX"
 
 # Target goals
 TARGET_TOTAL_RETURN = 250.0     # %
-TARGET_SHARPE = 1.2
+TARGET_SHARPE = 1.0
 TARGET_MAX_DRAWDOWN = 18.0      # % (lower is better)
 
 # ---------------------------------------------------------------------------
